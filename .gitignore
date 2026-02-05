@@ -1,0 +1,33 @@
+# Django
+__pycache__/
+*.py[cod]
+*$py.class
+db.sqlite3
+local_settings.py
+media/
+staticfiles/
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Python Virtual Env
+venv/
+env/
+.env
+
+# Desktop
+.DS_Store
+*.spec
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDEs
+.vscode/
+.idea/
